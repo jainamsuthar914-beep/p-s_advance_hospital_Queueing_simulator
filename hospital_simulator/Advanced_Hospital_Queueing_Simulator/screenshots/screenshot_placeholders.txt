@@ -1,0 +1,15 @@
+SCREENSHOT PLACEHOLDERS GUIDE
+=============================
+
+Place actual screenshots captured from running `python main.py` into this folder
+and paste them into the clearly marked screenshot boxes inside:
+  documentation/Hospital_Queueing_Simulator_Project_Report.docx
+
+Recommended Screenshots to Capture:
+1. 01_dashboard_overview.png      -> Main Dashboard with KPI cards, live queue, flow diagram, and mini-charts.
+2. 02_patient_queue_page.png      -> Patient Queue page showing priority-ordered patients and status badges.
+3. 03_department_management.png   -> Departments page showing Emergency, OPD, Diagnostics cards and staff roster.
+4. 04_analytics_graphs.png        -> Analytics page showing statistical cards and the 6 Matplotlib charts.
+5. 05_simulation_settings.png     -> Simulation Settings page with parameters, presets, and JSON controls.
+6. 06_patient_records_csv.png     -> Patient Records page showing search, filters, and CSV export buttons.
+7. 07_about_project.png           -> About Project page showing architecture diagram and queueing formulas.
